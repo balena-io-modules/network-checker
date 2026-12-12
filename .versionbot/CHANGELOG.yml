@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency undici to v7.30.5
+      hash: 8b160e1e4883bdee398ab4ac533d6d9eb4424d43
+      body: |
+        Update undici from 7.30.1 to 7.30.5
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 1.0.16
+  title: ""
+  date: 2026-12-12T00:03:42.294Z
+- commits:
     - subject: Update dependency rimraf to v6.1.4
       hash: 1c9db8b32c9652185702b949849e0807fa41718e
       body: |
