@@ -38,7 +38,7 @@
     "rimraf": "6.1.4",
     "ts-node": "10.9.2",
     "typescript": "5.9.3",
-    "undici": "7.30.5"
+    "undici": "8.14.1"
   },
   "versionist": {
     "publishedAt": "2026-12-12T00:03:42.326Z"
